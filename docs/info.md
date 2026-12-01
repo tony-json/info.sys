@@ -91,8 +91,8 @@
 
 ## Информационные процессы
 
-- > Исследование
-- > Анализ
+- Исследование
+- Анализ
 - Analysis is the process of breaking down a complex 
 topic into smaller parts in order to understand
 - Хранение и Обработка 

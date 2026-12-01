@@ -60,6 +60,7 @@
 
 
 
+
 ## Режимы Android
 
 - Пользовательские — Normal Mode, Safe Mode, SOS Mode.
@@ -406,6 +407,37 @@ The Best Удлинитель (не сетевой фильтр), с сечен�
 - Техник по ремонту компьютеров
 - Графический дизайнер
 
+
+#### Common Directories in GitHub Repositories
+
+- src/ – source code of the project.
+- lib/ – libraries or helper modules.
+- bin/ – executable scripts or binaries.
+- test/ – unit tests, integration tests.
+- docs/ – project documentation.
+- examples/ – example usage code.
+- scripts/ – utility or build scripts.
+- config/ – configuration files.
+- assets/ – images, fonts, static files.
+- build/ or dist/ – compiled output (sometimes ignored in .gitignore).
+- notebooks/ – Jupyter notebooks for data science projects.
+- data/ - local data
+- config/ - settings and config (YAML/JSON)
+- logs/ - Логи выполнения
+
+#### Common Files in GitHub Repositories
+
+- README.md – main documentation (Markdown).
+- LICENSE – license info (MIT, Apache, GPL, etc.).
+- .gitignore – files/folders ignored by Git.
+- CONTRIBUTING.md – guidelines for contributors.
+- CHANGELOG.md – version history.
+- Makefile – build/automation instructions (C, C++, Go, etc.).
+- Dockerfile – instruc- tions for building Docker images.
+- requirements.txt – Python dependencies.
+- pyproject.toml / setup.py – Python packaging configs.
+- package.json – Node.js project metadata & dependencies.
+- CMakeLists.txt – CMake build configuration.
 
 
 ## Ресурсы

@@ -34,7 +34,6 @@
 
 - Драйверы устройств, firmware
 - Системные вызовы (System Calls)
-
 - Компиляторы и интерпретаторы
 - Файлы и файловые системы
 - Управление процессами и потоками
@@ -177,40 +176,6 @@ USB/HDD/SSD/Google/Dropbox/Yandex Cloud:
 - /dev/sdX1 — EFI (512 MB) //Install Загрузчик GRUB2 на диске 
 - /dev/sdX2 — /system (100gb GB, ext4)
 - /dev/sdX3 — /data   (всё остальное, ext4) #backupcopy
-
-
-
-
-#### Common Directories in GitHub Repositories
-
-- src/ – source code of the project.
-- lib/ – libraries or helper modules.
-- bin/ – executable scripts or binaries.
-- test/ – unit tests, integration tests.
-- docs/ – project documentation.
-- examples/ – example usage code.
-- scripts/ – utility or build scripts.
-- config/ – configuration files.
-- assets/ – images, fonts, static files.
-- build/ or dist/ – compiled output (sometimes ignored in .gitignore).
-- notebooks/ – Jupyter notebooks for data science projects.
-- data/ - local data
-- config/ - settings and config (YAML/JSON)
-- logs/ - Логи выполнения
-
-#### Common Files in GitHub Repositories
-
-- README.md – main documentation (Markdown).
-- LICENSE – license info (MIT, Apache, GPL, etc.).
-- .gitignore – files/folders ignored by Git.
-- CONTRIBUTING.md – guidelines for contributors.
-- CHANGELOG.md – version history.
-- Makefile – build/automation instructions (C, C++, Go, etc.).
-- Dockerfile – instruc- tions for building Docker images.
-- requirements.txt – Python dependencies.
-- pyproject.toml / setup.py – Python packaging configs.
-- package.json – Node.js project metadata & dependencies.
-- CMakeLists.txt – CMake build configuration.
 
 
 
