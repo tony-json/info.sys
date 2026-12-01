@@ -56,5 +56,5 @@
 
 ## Ресурсы
 
-- [Тимофей Хирьянов](https://www.youtube.com/@tkhirianov) 
+
 

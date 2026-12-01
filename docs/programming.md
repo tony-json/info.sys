@@ -10,7 +10,6 @@
 ## Основы программирования
 
 - Переменные
-- Константы
 - Типы данных
 - Преобразование типов
 - Операторы
@@ -30,7 +29,11 @@
 - Управление памятью
 - Указатели
 - Ссылки
-- Стандартная библиотека
+------------------------
+- Алгоритмы и структуры данных
+- Синтаксис языка программирования
+- Библиотеки и фреймворки
+
 
 
 
@@ -90,7 +93,6 @@
 ## Ресурсы
 
 - [Курсы программирования PurpleSchool](https://purpleschool.ru/)
-- [Тимофей Хирьянов](https://www.youtube.com/@tkhirianov) 
 - [Artsorax](https://www.youtube.com/@artsorax)
 - [Rebrain](https://www.youtube.com/@rebrainme)
 - [Digitalize](https://youtube.com/@t0digital) 
@@ -141,7 +143,7 @@
 - [w3schools](https://www.w3schools.com/)
 - [html5book](https://html5book.ru/)
 - [codepen.io](https://codepen.io/trending)
-
+----------------------------------------------------
 - [Award Leaders](https://www.awwwards.com/winner-list/)
 - [Codrops](https://tympanus.net/codrops/hub/)
 - [Behance](https://www.behance.net/)
