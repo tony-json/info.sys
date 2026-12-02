@@ -11,7 +11,6 @@
 - Тестирование безопасности:
     - мобильных приложений
     - веб-безопасности
-- The OWASP Foundation
 - Социальная инженерия
 
 
@@ -124,11 +123,13 @@
 - Обновление программного обеспечения и операционной системы
 - Information Security, Offensive security, Red teaming, Penetration testing
 
-* *Antivirus software*
+*Antivirus software*
+
 - Microsoft Defender (Basic security, Antivirus + Firewall)
 - Kaspersky Small Office Security (Усиленная защита)
 
-* *Родительский контроль (Parental controls)*
+*Родительский контроль (Parental controls)*
+
 - Google Family Link 
 - Apple (Экранное время, раздел Семья)
 - AirDroid
@@ -136,7 +137,7 @@
 
 ## Уязвимость
 
-*Уязвимость* — это недостаток или слабость в проектировании, реализации или управлении системой.
+Уязвимость — это недостаток или слабость в проектировании, реализации или управлении системой.
 Если ошибка может позволить злоумышленнику скомпрометировать конфиденциальность, целостность 
 или доступность системных ресурсов, её можно считать уязвимостью.
 Без уязвимости эксплойт, как правило, не может получить доступ. 
@@ -162,17 +163,7 @@
 - Дизассемблер (Disassembler) — преобразует машинный код в инструкции языка ассемблера
 
 
-**Основные компоненты**
-
-- C2 Server / Team Server
-- C2 Client / Operator Console
-- Agent / Beacon / Implant
-- [awesome-command-control](https://github.com/tcostam/awesome-command-control)
-----------------------------------------------------
-- декомпиляция, внедрение кода и обратная сборка apk файлов
-
-
-## infosec resource
+## Ресурсы
 
 - Google and Firefox Developer Tools
 ----------------------------------------------------

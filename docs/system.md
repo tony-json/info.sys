@@ -69,7 +69,7 @@ Unified Extensible Firmware Interface или UEFI  — это встроенно
 Он пришел на смену устаревшему классическому BIOS.
 
 
-### Процесс загрузки Linux
+## Процесс загрузки Linux
 
 1. Инициализация оборудования (BIOS / UEFI)
 	- BIOS: Выполняет самотестирование при включении (POST), ищет загрузочный сектор (MBR) на физическом носителе и передает управление первичному загрузчику.
@@ -148,7 +148,7 @@ Unified Extensible Firmware Interface или UEFI  — это встроенно
 
 
 
-#### Daemon (computing)
+## Daemon (computing)
 
 - systemd is a software suite for system and service management on Linux
 - daemons and utilities, including device management, login management, network connection and event logging.
@@ -156,7 +156,7 @@ of naming daemons by appending the letter d (sshd, udevd)
 *systemd utils* - systemctl, journalctl, loginctl
 
 
-####  Pipeline
+##  Pipeline
 
 Pipeline - the output (stdout) of each process is 
 passed directly as the input (stdin) to the next process.
@@ -170,7 +170,7 @@ passed directly as the input (stdin) to the next process.
 
 
 
-#### Best practice for Data storage, Data backup*
+## Best practice for Data storage, Data backup*
 
 USB/HDD/SSD/Google/Dropbox/Yandex Cloud:
 - /dev/sdX1 — EFI (512 MB) //Install Загрузчик GRUB2 на диске 
@@ -179,12 +179,12 @@ USB/HDD/SSD/Google/Dropbox/Yandex Cloud:
 
 
 
-#### Everything is a file (Unix)
+## Everything is a file (Unix)
 
 
-#### Расширение файлов
+## Расширение файлов
 
-##### Text-based Extensions
+**Text-based Extensions**
 
 - .js — JavaScript (frontend, backend)  
 - .ts — TypeScript (typed JavaScript)  
@@ -207,7 +207,8 @@ USB/HDD/SSD/Google/Dropbox/Yandex Cloud:
 - .ini — INI (legacy configs)  
 
 
-##### Binary Extensions
+**Binary Extensions**
+
 - .exe — Windows executables  
 - .dll — Windows dynamic-link library  
 - .so — Linux shared object library  
@@ -248,7 +249,7 @@ USB/HDD/SSD/Google/Dropbox/Yandex Cloud:
 - Командная строка Linux. Полное руководство. Уильям Шоттс 
 - Ubuntu CLI cheat sheet. Official Docs of Canonical 
 
-#### GNU/Linux Package
+**GNU/Linux Package**
 
 - Cookbook, Documentation, Manual is a cookery book.
 - [info](https://en.wikipedia.org/wiki/Info_(Unix)) 
