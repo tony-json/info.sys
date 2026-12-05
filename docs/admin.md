@@ -3,41 +3,38 @@
 ## Содержание
 
 
-
-
-
 ## Information System Engineering Tools
 
-* Brands: Xiaomi, Samsung, D-link, TpLink, Mikrotik, Asus, HP
-* notebook, miniPC, tablet, smartphone, keyboard
-* Docking station Xiaomi XMTIO01YM
-* RouterBoard mikrotik - RouterOS
-* коммутатор/switch TP-Link/D-Link/hikvision/HUAWEI/Ubiquiti
-* Microprocessors and Microcontrollers for creating digital devices
-* Programmable microcomputers, Raspberry Pi printed circuit board, Arduino
-* Electronic book (устройство, e-book reader) OnyxBoox
+- Brands: Xiaomi, Samsung, D-link, TpLink, Mikrotik, Asus, HP
+- notebook, miniPC, tablet, smartphone, keyboard
+- Docking station Xiaomi XMTIO01YM
+- RouterBoard mikrotik - RouterOS
+- коммутатор/switch TP-Link/D-Link/hikvision/HUAWEI/Ubiquiti
+- Microprocessors and Microcontrollers for creating digital devices
+- Programmable microcomputers, Raspberry Pi printed circuit board, Arduino
+- Electronic book (устройство, e-book reader) OnyxBoox
 ----------------------------------------------------
-* Multimeter 
-* Electric soldering iron, Solder, Pine rosin (flux)
-* Silicone soldering mat
-* LTE/5G/GSM  mikrotik Chateau 5G ax
-* USB ethernet/Wireless card supported 5GHz for kali
-* video recorder, IP camera DVR (или IP camera ) hikvision/hiwatch DS-N332 + switch
-* RAM DDR1-5 1300-1600Mhz 
-* connectors USB/SATA/USB Type-C
-* connectors HDMI > VGA < HDMI
-* connectors - Docking station USB/HDMI/RG45/Type-C
-* mini Screwdriver
-* Patch cable (Connector RG45, Optic cable)
-* Crimp (joining)
-* Cable tester RG45
-* POST CARD
-* Bluetoth/USB keyboard
-* USB/Type-C OTG for android
-* Cordless rotary hammers, cordless screwdrivers
-* Construction ladders and stepladders
-* TV Samsung/Xiaomi 2/4K 109cm
-* monitor msi, samsung 2/4K HD,FULLHD-2000
+- Multimeter 
+- Electric soldering iron, Solder, Pine rosin (flux)
+- Silicone soldering mat
+- LTE/5G/GSM  mikrotik Chateau 5G ax
+- USB ethernet/Wireless card supported 5GHz for kali
+- video recorder, IP camera DVR (или IP camera ) hikvision/hiwatch DS-N332 + switch
+- RAM DDR1-5 1300-1600Mhz 
+- connectors USB/SATA/USB Type-C
+- connectors HDMI > VGA < HDMI
+- connectors - Docking station USB/HDMI/RG45/Type-C
+- mini Screwdriver
+- Patch cable (Connector RG45, Optic cable)
+- Crimp (joining)
+- Cable tester RG45
+- POST CARD
+- Bluetoth/USB keyboard
+- USB/Type-C OTG for android
+- Cordless rotary hammers, cordless screwdrivers
+- Construction ladders and stepladders
+- TV Samsung/Xiaomi 2/4K 109cm
+- monitor msi, samsung 2/4K HD,FULLHD-2000
 - Uninterruptible power supply (UPS) Voltage regulator
 ----------------------------------------------------
 
@@ -262,7 +259,7 @@ Left/Right
 
 
 
-### Электричество
+## Электричество
 
 Электричество (лат. electricus) — совокупность явлений, обусловленных 
 существованием, взаимодействием и движением электрических зарядов. 
@@ -408,7 +405,7 @@ The Best Удлинитель (не сетевой фильтр), с сечен�
 - Графический дизайнер
 
 
-#### Common Directories in GitHub Repositories
+## Common Directories in GitHub Repositories
 
 - src/ – source code of the project.
 - lib/ – libraries or helper modules.
@@ -425,7 +422,7 @@ The Best Удлинитель (не сетевой фильтр), с сечен�
 - config/ - settings and config (YAML/JSON)
 - logs/ - Логи выполнения
 
-#### Common Files in GitHub Repositories
+## Common Files in GitHub Repositories
 
 - README.md – main documentation (Markdown).
 - LICENSE – license info (MIT, Apache, GPL, etc.).
