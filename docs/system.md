@@ -156,11 +156,25 @@ of naming daemons by appending the letter d (sshd, udevd)
 *systemd utils* - systemctl, journalctl, loginctl
 
 
-##  Pipeline
+## Стандартные потоки
 
-Pipeline - the output (stdout) of each process is 
-passed directly as the input (stdin) to the next process.
+Стандартные потоки — это три готовых канала связи, через которые любая программа получает данные, выдает результат и сообщает об ошибках. 
 
+- Стандартный ввод (stdin). Это канал, через который программа получает информацию.
+- Стандартный вывод (stdout). Это канал, через который программа отправляет результат своей работы.
+- Стандартный поток ошибок (stderr). Это канал, через который программа сообщает об ошибках и предупреждениях.
+
+В терминале (например, в Linux или macOS) управлять потоками можно с помощью специальных символов: >, <, 2> и |.
+
+
+##  Конвейер (англ. pipeline) 
+
+Конвейер (англ. pipeline) - набор процессов, связанных между собой стандартными потоками, 
+так что выходной текст каждого процесса ( stdout ) передается непосредственно в качестве входных данных ( stdin ) следующему процессу. 
+Второй процесс запускается, пока первый процесс еще выполняется, и они выполняются одновременно.
+
+Конвейеры в интерфейсах командной строки:
+- команда1 | команда2 | команда3
 
 ----------------------------------------------------
 *Operation system tools*
@@ -169,70 +183,9 @@ passed directly as the input (stdin) to the next process.
 ----------------------------------------------------
 
 
+## Всё - это файл (Unix)
 
-## Best practice for Data storage, Data backup*
-
-USB/HDD/SSD/Google/Dropbox/Yandex Cloud:
-- /dev/sdX1 — EFI (512 MB) //Install Загрузчик GRUB2 на диске 
-- /dev/sdX2 — /system (100gb GB, ext4)
-- /dev/sdX3 — /data   (всё остальное, ext4) #backupcopy
-
-
-
-## Everything is a file (Unix)
-
-
-## Расширение файлов
-
-**Text-based Extensions**
-
-- .js — JavaScript (frontend, backend)  
-- .ts — TypeScript (typed JavaScript)  
-- .py — Python (scripting, backend, ML/AI)  
-- .java — Java (enterprise, Android)  
-- .rb — Ruby (web, scripting)  
-- .php — PHP (web backend)  
-- .html — HTML (markup for web)  
-- .css — CSS (stylesheets)  
-- .json — JSON (data, configuration)  
-- .xml — XML (data, configuration)  
-- .yml / .yaml — YAML (configs, CI/CD pipelines)  
-- .md — Markdown (documentation, README files)  
-- .c — C (systems programming)  
-- .cpp — C++ (high-performance apps)  
-- .h / .hpp — C/C++ headers  
-- .kt — Kotlin (Android, backend)  
-- .sh — Shell scripts (automation, Linux)  
-- .bat — Batch scripts (Windows automation)   
-- .ini — INI (legacy configs)  
-
-
-**Binary Extensions**
-
-- .exe — Windows executables  
-- .dll — Windows dynamic-link library  
-- .so — Linux shared object library  
-- .o — Compiled object file  
-- .class — Java bytecode  
-- .jar — Java Archive (mixed code/resources)  
-- .apk — Android application package  
-- .app — macOS application bundle  
-- .a — Static library (C/C++)  
-- .bin — Raw binary data  
-- .iso — Disk image  
-- .dmg — macOS disk image  
-- .img — System/firmware image  
-- .deb — Debian package  
-- .tar / .gz / .zip — Archives (may include sources or binaries)  
-- .pdf — Portable Document Format (docs, manuals)  
-- .png / .jpg / .jpeg / .gif / .svg — Images (assets)   
-- .ttf / .otf — Fonts  
-- .mp3 / .wav / .ogg — Audio files  
-- .mp4 / .avi / .mkv — Video files  
-
-
-
-
+"Всё - это файл" - это подход к проектированию интерфейсов в производных Unix-системах.
 
 ## Ресурсы
 

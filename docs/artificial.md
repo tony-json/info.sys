@@ -99,11 +99,12 @@ Transformer = система, которая автоматически нахо
 
 ## AI Coding Agents
 
-- [GitHub Copilot](https://github.com/) 
-- [Anthropic](https://www.anthropic.com/)
-- [Google AI for Developers](https://ai.google.dev/) 
+- [GitHub Copilot](https://github.com/github) 
+- [Anthropic](https://github.com/anthropics)
+- [ai.google](https://ai.google) 
 - [OpenAI for developers](https://developers.openai.com/)
 - [x.ai](https://x.ai/)
+----------------------------------------------------
 - [OpenRouter](https://openrouter.ai/)
 - [Huggingface](https://huggingface.co/)
 - [JetBrains Junie]()

@@ -254,7 +254,54 @@ Left/Right
 
 
 
+## Расширение файлов
 
+**Text-based Extensions**
+
+- .js — JavaScript (frontend, backend)  
+- .ts — TypeScript (typed JavaScript)  
+- .py — Python (scripting, backend, ML/AI)  
+- .java — Java (enterprise, Android)  
+- .rb — Ruby (web, scripting)  
+- .php — PHP (web backend)  
+- .html — HTML (markup for web)  
+- .css — CSS (stylesheets)  
+- .json — JSON (data, configuration)  
+- .xml — XML (data, configuration)  
+- .yml / .yaml — YAML (configs, CI/CD pipelines)  
+- .md — Markdown (documentation, README files)  
+- .c — C (systems programming)  
+- .cpp — C++ (high-performance apps)  
+- .h / .hpp — C/C++ headers  
+- .kt — Kotlin (Android, backend)  
+- .sh — Shell scripts (automation, Linux)  
+- .bat — Batch scripts (Windows automation)   
+- .ini — INI (legacy configs)  
+
+
+**Binary Extensions**
+
+- .exe — Windows executables  
+- .dll — Windows dynamic-link library  
+- .so — Linux shared object library  
+- .o — Compiled object file  
+- .class — Java bytecode  
+- .jar — Java Archive (mixed code/resources)  
+- .apk — Android application package  
+- .app — macOS application bundle  
+- .a — Static library (C/C++)  
+- .bin — Raw binary data  
+- .iso — Disk image  
+- .dmg — macOS disk image  
+- .img — System/firmware image  
+- .deb — Debian package  
+- .tar / .gz / .zip — Archives (may include sources or binaries)  
+- .pdf — Portable Document Format (docs, manuals)  
+- .png / .jpg / .jpeg / .gif / .svg — Images (assets)   
+- .ttf / .otf — Fonts  
+- .mp3 / .wav / .ogg — Audio files  
+- .mp4 / .avi / .mkv — Video files  
+- 
 
 
 
@@ -405,36 +452,40 @@ The Best Удлинитель (не сетевой фильтр), с сечен�
 - Графический дизайнер
 
 
+- 
 ## Common Directories in GitHub Repositories
 
-- src/ – source code of the project.
-- lib/ – libraries or helper modules.
-- bin/ – executable scripts or binaries.
-- test/ – unit tests, integration tests.
+- src/ – source code of the project
+- lib/ – libraries or helper modules
+- bin/ – executable scripts or binaries
+- test/ – unit tests, integration tests
 - docs/ – project documentation.
-- examples/ – example usage code.
-- scripts/ – utility or build scripts.
-- config/ – configuration files.
-- assets/ – images, fonts, static files.
-- build/ or dist/ – compiled output (sometimes ignored in .gitignore).
-- notebooks/ – Jupyter notebooks for data science projects.
+- assets/ – images, fonts, static files
+- build/ or dist/ – compiled output (sometimes ignored in .gitignore)
 - data/ - local data
 - config/ - settings and config (YAML/JSON)
 - logs/ - Логи выполнения
 
 ## Common Files in GitHub Repositories
 
-- README.md – main documentation (Markdown).
-- LICENSE – license info (MIT, Apache, GPL, etc.).
-- .gitignore – files/folders ignored by Git.
-- CONTRIBUTING.md – guidelines for contributors.
-- CHANGELOG.md – version history.
-- Makefile – build/automation instructions (C, C++, Go, etc.).
-- Dockerfile – instruc- tions for building Docker images.
-- requirements.txt – Python dependencies.
-- pyproject.toml / setup.py – Python packaging configs.
-- package.json – Node.js project metadata & dependencies.
-- CMakeLists.txt – CMake build configuration.
+- README.md – main documentation (Markdown)
+- LICENSE – license info (MIT, Apache, GPL)
+- .gitignore – files/folders ignored by Git
+- CHANGELOG.md – version history
+- Makefile – build/automation instructions (C, C++, Go, etc.)
+- Dockerfile – instruc- tions for building Docker images
+- requirements.txt – Python dependencies
+- pyproject.toml / setup.py – Python packaging configs
+- package.json – Node.js project metadata & dependencies
+- CMakeLists.txt – CMake build configuration
+
+
+## Best practice for Data storage, Data backup*
+
+USB/HDD/SSD/Google/Dropbox/Yandex Cloud:
+- /dev/sdX1 — EFI (512 MB) //Install Загрузчик GRUB2 на диске 
+- /dev/sdX2 — /system (100gb GB, ext4)
+- /dev/sdX3 — /data   (всё остальное, ext4) #backupcopy
 
 
 ## Ресурсы
@@ -442,7 +493,7 @@ The Best Удлинитель (не сетевой фильтр), с сечен�
 - [Системный администратор](https://en.wikipedia.org/wiki/System_administrator)
 - [Профессии в сфере информационных технологий](https://en.wikipedia.org/wiki/Category:Information_technology_occupations)
 - [Ремонт: Ноутбуков, Компьютеров](https://vlab.su)
-- [Hetman Software](https://www.youtube.com/@Hetman-Software/playlists) 
+- [Hetman Software](https://www.youtube.com/@Hetman-Software) 
 - [remontka.pro](https://remontka.pro/)
 - [С чего начать ремонтировать технику](https://notebook-31.ru/)
 ---

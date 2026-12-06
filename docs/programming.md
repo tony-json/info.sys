@@ -93,19 +93,21 @@
 ## Ресурсы
 
 - [Курсы программирования PurpleSchool](https://purpleschool.ru/)
-- [Artsorax](https://www.youtube.com/@artsorax)
+- [Sorax](https://www.youtube.com/@artsorax)
 - [Rebrain](https://www.youtube.com/@rebrainme)
 - [Digitalize](https://youtube.com/@t0digital) 
 - [Alek OS](https://youtube.com/@AlekOS) 
 - [Bogdan Stashchuk](https://www.youtube.com/@Bogdan_Stashchuk)
-- [ADV-IT - for DevOps Engineers](https://www.youtube.com/@ADV-IT)
+- [ADV-IT - for DevOps](https://www.youtube.com/@ADV-IT)
 - [Yuriy Semyenkov for DevOps](https://www.youtube.com/@etogeek)
-- Google and Firefox Developer Tools
+
 ----------------------------------------------------
+**Google for Developer**
+
+- [Google and Firefox Developer Tools](https://developer.chrome.com/docs/devtools/)
 - [Developer products](https://developers.google.com/products)
 - [Android OS Documentation](https://source.android.com/docs)
 - [Android Developer centers](https://developer.android.com/)
-
 
 **Python**
 
@@ -144,7 +146,7 @@
 - [html5book](https://html5book.ru/)
 - [codepen.io](https://codepen.io/trending)
 ----------------------------------------------------
-- [Award Leaders](https://www.awwwards.com/winner-list/)
+- [Award Leaders](https://www.awwwards.com)
 - [Codrops](https://tympanus.net/codrops/hub/)
 - [Behance](https://www.behance.net/)
 - [envato - themeforest](https://themeforest.net/)
