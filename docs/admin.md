@@ -452,7 +452,7 @@ The Best Удлинитель (не сетевой фильтр), с сечен�
 - Графический дизайнер
 
 
-- 
+
 ## Common Directories in GitHub Repositories
 
 - src/ – source code of the project

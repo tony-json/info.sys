@@ -204,7 +204,7 @@ of naming daemons by appending the letter d (sshd, udevd)
 
 **GNU/Linux Package**
 
-- Cookbook, Documentation, Manual is a cookery book.
+- Cookbook, Documentation, Manual is a cookery book
 - [info](https://en.wikipedia.org/wiki/Info_(Unix)) 
 - [man](https://mirrors.edge.kernel.org/pub/linux/docs/man-pages/book/) 
 - [help](https://en.wikipedia.org/wiki/Apropos_%28Unix%29?utm_source=chatgpt.com) 
@@ -222,11 +222,10 @@ of naming daemons by appending the letter d (sshd, udevd)
 - [GNU Coreutils html](https://www.gnu.org/software/coreutils/manual/coreutils.html)
 - [GNU Software](https://www.gnu.org/software/software.html) 
 - [GNU Manuals Online](https://www.gnu.org/manual/manual.html)
-- [Linux Network Administrators Guide](https://tldp.org/LDP/nag2/index.html)
 - [Bash (Unix shell)](https://www.gnu.org/software/bash/manual/bash.pdf)
-- [LAMP](https://github.com/gnulinuxpro)
-- [BusyBox, Toybox]() - is a free and open-source software - 200 Unix command line utilities.
-- [util-linux]() is a package of utilities.
+- [gnulinuxpro](https://github.com/gnulinuxpro)
+- [BusyBox, Toybox]() - is a free and open-source software - 200 Unix command line utilities
+- [util-linux]() is a package of utilities
 
 
 

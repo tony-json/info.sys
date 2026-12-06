@@ -37,8 +37,6 @@
  
 
 
-
-
 ## Большая языковая модель (LLM)
 
 Большая языковая модель (LLM) — суперсистема автозаполнения текста.
@@ -97,34 +95,7 @@ Transformer = система, которая автоматически нахо
 Автономные системы на базе LLM, которые могут самостоятельно планировать шаги, использовать внешние инструменты 
 (API, браузер, терминал) и выполнять сложные задачи без постоянного контроля человека.
 
-## AI Coding Agents
 
-- [GitHub Copilot](https://github.com/github) 
-- [Anthropic](https://github.com/anthropics)
-- [ai.google](https://ai.google) 
-- [OpenAI for developers](https://developers.openai.com/)
-- [x.ai](https://x.ai/)
-----------------------------------------------------
-- [OpenRouter](https://openrouter.ai/)
-- [Huggingface](https://huggingface.co/)
-- [JetBrains Junie]()
-- [Cline]()
-- [Devin Desktop]()
-----------------------------------------------------
-* *AI Agents*
-- [OpenClaw](https://github.com/openclaw)
-- [clawhub](https://clawhub.ai/)
-- [hermes-agent](https://github.com/NousResearch/hermes-agent)
-----------------------------------------------------
-* *Frameworks*
-- [LangChain, LangGraph](https://github.com/langchain-ai)
-- [LlamaIndex](https://github.com/run-llama/)
-----------------------------------------------------
-- [Best AI Coding Agents for Developers (2026)](https://junie.jetbrains.com/blog/best-ai-coding-agents/)
-- [ИИ-инструменты для разработки](https://youtube.com/playlist?list=PLhZj4EWV4TniIoUTgFzDMQBeBIwwd13_U&si=A53ZKKPIRq0ZA8TM)
-- [AI Агент с НУЛЯ - ADV-IT](https://youtu.be/yQwtdUtaBQw?si=-wOeJEvkRJYC2_3S)
-- [The 2026 Guide to AI Agents](https://www.ibm.com/think/ai-agents)
-- [What are AI agents?](https://github.com/resources/articles/what-are-ai-agents)
 
 
 ## Навыки агентов (Skills.md) 
@@ -168,7 +139,7 @@ Add your instructions here that Claude will follow when this skill is active
 
 ## The must-have for AI agents
 
-- **README.md** — Как запустить и использовать проект?
+- **README.md** — Что делает проект, как приступить к работе с проектом
 - **AGENTS.md** — Системный промпт
 - **SKILLS.md** — Какие навыки у AI есть и как их использовать?
 - **ARCHITECTURE.md** — Как она устроена?
@@ -198,9 +169,6 @@ Add your instructions here that Claude will follow when this skill is active
 
 
 
-
-
-
 ## Механизм внимания (Attention)
 
 Механизм внимания (Attention) в машинном обучении — это техника, которая позволяет нейронным сетям 
@@ -222,9 +190,42 @@ RAG (Retrieval-Augmented Generation) — это подход в искусств
 Состоит из связанных узлов (нейронов), передающих и преобразующих сигналы.
 
 
-
 ## Ресурсы
 
 - [List of AI-assisted software development tools](https://en.wikipedia.org/wiki/List_of_AI-assisted_software_development_tools)
+- [AI Code Guide](https://github.com/automata/aicodeguide)
+
+**AI Coding Agents**
+
+- [GitHub Copilot](https://github.com/github) 
+- [Anthropic](https://github.com/anthropics)
+- [ai.google](https://ai.google) 
+- [Google Antigravity](https://antigravity.google/)
+- [OpenAI for developers](https://developers.openai.com/)
+- [x.ai](https://x.ai/)
+----------------------------------------------------
+- [OpenRouter](https://openrouter.ai/)
+- [Huggingface](https://huggingface.co/)
+- [JetBrains Junie]()
+- [Cline]()
+- [Devin Desktop]()
+----------------------------------------------------
+* *AI Agents*
+- [OpenClaw](https://github.com/openclaw)
+- [clawhub](https://clawhub.ai/)
+- [hermes-agent](https://github.com/NousResearch/hermes-agent)
+----------------------------------------------------
+* *Frameworks*
+- [LangChain, LangGraph](https://github.com/langchain-ai)
+- [LlamaIndex](https://github.com/run-llama/)
+----------------------------------------------------
+- [Best AI Coding Agents for Developers (2026)](https://junie.jetbrains.com/blog/best-ai-coding-agents/)
+- [ИИ-инструменты для разработки](https://youtube.com/playlist?list=PLhZj4EWV4TniIoUTgFzDMQBeBIwwd13_U&si=A53ZKKPIRq0ZA8TM)
+- [AI Агент с НУЛЯ - ADV-IT](https://youtu.be/yQwtdUtaBQw?si=-wOeJEvkRJYC2_3S)
+- [The 2026 Guide to AI Agents](https://www.ibm.com/think/ai-agents)
+- [What are AI agents?](https://github.com/resources/articles/what-are-ai-agents)
+
+
+
 
 

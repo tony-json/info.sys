@@ -55,5 +55,5 @@
 
 ## Ресурсы
 
-
+- [The Algorithms](https://github.com/TheAlgorithms)
 
