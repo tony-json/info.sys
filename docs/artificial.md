@@ -224,7 +224,7 @@ RAG (Retrieval-Augmented Generation) — это подход в искусств
 - [AI Агент с НУЛЯ - ADV-IT](https://youtu.be/yQwtdUtaBQw?si=-wOeJEvkRJYC2_3S)
 - [The 2026 Guide to AI Agents](https://www.ibm.com/think/ai-agents)
 - [What are AI agents?](https://github.com/resources/articles/what-are-ai-agents)
-
+- [AGENTS.md](https://agents.md/)
 
 
 
